@@ -4,8 +4,7 @@ Site portfolio personnel : frontend statique (HTML5 / CSS3 / JavaScript vanilla)
 + espace d'administration PHP 8 / MySQL (PDO), compatible hébergement mutualisé
 type ByetHost.
 
-- Site public : https://portfoliomarcel.byethost6.com
-- Administration : https://portfoliomarcel.byethost6.com/admin/
+- Ancienne version, gardée en archive. Site actuel : https://marcelalle.is-a.dev
 
 ---
 
