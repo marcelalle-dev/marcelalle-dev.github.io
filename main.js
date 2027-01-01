@@ -366,9 +366,6 @@ const themeManager = new ThemeManager();
 // Initialiser les animations au scroll
 const scrollAnimator = new ScrollAnimator();
 
-// Charger l'état d'authentification
-loadAuthState();
-
 // Ajouter les animations CSS
 const style = document.createElement('style');
 style.textContent = `
